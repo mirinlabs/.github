@@ -2,7 +2,7 @@
 
 **[Mirin](https://mirin.com)** is a website platform for small businesses, with an AI builder. It starts with a free homepage redesign. Then owners change their site by asking in plain words, and Mirin hosts and runs it.
 
-This organization hosts public open-data web performance, platform comparison, and AI search readability benchmarks published by **[Mirin Research](https://mirin.com/research)** under **CC BY 4.0**.
+This organization hosts public open-data web performance, platform comparison, and AI search readability benchmarks published by **[Mirin Research](https://mirin.com/research)** under **CC BY 4.0**. Permanent DOI archives are mirrored on [CERN Zenodo](https://zenodo.org/communities/mirin-research) and [Figshare](https://figshare.com/authors/Mirin_Research/26540980).
 
 ## Open Research & Datasets (CC BY 4.0)
 
