@@ -2,15 +2,16 @@
 
 **[Mirin](https://mirin.com)** is a website platform for small businesses, with an AI builder. It starts with a free homepage redesign. Then owners change their site by asking in plain words, and Mirin hosts and runs it.
 
-This organization hosts public open-data web performance and AI search readiness benchmarks published by **[Mirin Research](https://mirin.com/research)** under **CC BY 4.0**.
+This organization hosts public open-data web performance, platform comparison, and AI search readability benchmarks published by **[Mirin Research](https://mirin.com/research)** under **CC BY 4.0**.
 
 ## Open Research & Datasets (CC BY 4.0)
 
-| Study | Sample | Key Finding | Report & Data |
+| Report | Sample | Key Finding | Report & Open Data |
 | --- | ---: | --- | --- |
-| **2027 Local Business AI Search Readiness Census** | 1,063 sites (949 clean HTML, 114 WAF walls, 135 Chromium audits) | 30.6% AI-ready (75+); 64.6% miss typed `LocalBusiness` JSON-LD; 27.5% publish verified `/llms.txt`; 10.7% hit WAF bot walls | [Full Census](https://mirin.com/research/local-business-ai-search-readability-2027) · [Open Dataset](https://github.com/mirinlabs/ai-search-readability-benchmark-2027) · [DOI](https://doi.org/10.5281/zenodo.24695958) |
-| **2027 Small Business Website Speed Benchmark** | 692 sites (686 valid Lighthouse mobile LCP) | 8.13s median lab mobile LCP; 92.9% load over 3.0s; only 3.5% meet Google's 2.5s Good threshold; 58.3% fail readability | [Full Benchmark](https://mirin.com/research/small-business-website-speed-benchmark-2027) · [Open Dataset](https://github.com/mirinlabs/website-speed-benchmarks-2027) · [DOI](https://doi.org/10.5281/zenodo.24695956) |
-| **2027 State of Private Practice Websites** | 170 therapist sites (169 valid Lighthouse mobile LCP) | 10.35s median lab mobile LCP; 97.0% load over 3.0s; 1.8% meet Google's 2.5s Good threshold; 56.2% fail readability | [Full Study](https://mirin.com/research/state-of-therapist-websites-2027) · [Open Dataset](https://github.com/mirinlabs/website-speed-benchmarks-2027) · [DOI](https://doi.org/10.5281/zenodo.24695956) |
+| **9 Website Platforms, Tested Live** | 406 sites across 9 platforms (377 clean HTML, 116 mobile Lighthouse) | 94.0% of mobile audits exceed 3.0s (only 3.4% under 2.5s); 23.4% get under 10 est. Google visits/mo (GoDaddy 56.0%); 38.7% miss `LocalBusiness` JSON-LD; Scorpion 100% HTTP 403 | [Full Report](https://mirin.com/research/website-builder-benchmarks-2027) · [Open Dataset](https://github.com/mirinlabs/website-builder-benchmarks-2027) |
+| **Can AI Search Actually Read Local Websites?** | 1,063 sites (949 clean HTML, 114 WAF walls, 135 Chromium audits) | 30.6% AI-ready (75+); 64.6% miss typed `LocalBusiness` JSON-LD; 27.5% publish verified `/llms.txt`; 10.7% hit WAF bot walls | [Full Report](https://mirin.com/research/local-business-ai-search-readability-2027) · [Open Dataset](https://github.com/mirinlabs/ai-search-readability-benchmark-2027) · [DOI](https://doi.org/10.5281/zenodo.24695958) |
+| **The 10-Second Waiting Room: Why Therapy Websites Lose Mobile Clients** | 170 therapist sites (169 valid Lighthouse mobile LCP) | 10.35s median lab mobile LCP; 97.0% load over 3.0s; 1.8% meet Google's 2.5s Good threshold; 56.2% fail readability | [Full Report](https://mirin.com/research/state-of-therapist-websites-2027) · [Open Dataset](https://github.com/mirinlabs/website-speed-benchmarks-2027) · [DOI](https://doi.org/10.5281/zenodo.24695956) |
+| **Which Small-Business Industries Have the Slowest Websites?** | 692 sites (686 valid Lighthouse mobile LCP) | 8.13s median lab mobile LCP; 92.9% load over 3.0s; only 3.5% meet Google's 2.5s Good threshold; 58.3% fail readability | [Full Report](https://mirin.com/research/small-business-website-speed-benchmark-2027) · [Open Dataset](https://github.com/mirinlabs/website-speed-benchmarks-2027) · [DOI](https://doi.org/10.5281/zenodo.24695956) |
 
 ## Free Browser-Local Diagnostic Tools
 
@@ -18,7 +19,7 @@ This organization hosts public open-data web performance and AI search readiness
 - [LocalBusiness Schema Generator](https://mirin.com/tools/local-business-schema-generator): Build valid `LocalBusiness` JSON-LD with hours, coordinates, service areas, and `sameAs` links.
 - [Therapist Website Grader](https://mirin.com/tools/therapist-website-grader): Score private-practice mobile speed, readability, and intake clarity.
 - [Contractor Website Audit](https://mirin.com/tools/contractor-website-audit) & [Med Spa Website Audit](https://mirin.com/tools/med-spa-website-audit): Benchmark home-service and medical-aesthetics sites against cohort medians.
-- [Good Faith Estimate Template](https://mirin.com/tools/good-faith-estimate-template): Generate No Surprises Act compliant estimates locally in the browser with zero server storage.
+- [Good Faith Estimate Generator](https://mirin.com/tools/good-faith-estimate-generator): Generate No Surprises Act compliant estimates locally in the browser with zero server storage.
 
 ## Platform & Documentation
 
