@@ -8,9 +8,9 @@ This organization hosts public open-data web performance and AI search readiness
 
 | Study | Sample | Key Finding | Report & Data |
 | --- | ---: | --- | --- |
-| **2027 Local Business AI Search Readiness Census** | 1,063 sites (949 clean HTML, 114 WAF walls, 135 Chromium audits) | 30.6% AI-ready (75+); 64.6% miss typed `LocalBusiness` JSON-LD; 27.5% publish verified `/llms.txt`; 10.7% hit WAF bot walls | [Full Census](https://mirin.com/research/local-business-ai-search-readability-2027) · [Open Dataset](https://github.com/mirinlabs/ai-search-readability-benchmark-2027) |
-| **2027 Small Business Website Speed Benchmark** | 692 sites (686 valid Lighthouse mobile LCP) | 8.13s median lab mobile LCP; 92.9% load over 3.0s; only 3.5% meet Google's 2.5s Good threshold; 58.3% fail readability | [Full Benchmark](https://mirin.com/research/small-business-website-speed-benchmark-2027) · [Open Dataset](https://github.com/mirinlabs/website-speed-benchmarks-2027) |
-| **2027 State of Private Practice Websites** | 170 therapist sites (169 valid Lighthouse mobile LCP) | 10.35s median lab mobile LCP; 97.0% load over 3.0s; 1.8% meet Google's 2.5s Good threshold; 56.2% fail readability | [Full Study](https://mirin.com/research/state-of-therapist-websites-2027) · [Open Dataset](https://github.com/mirinlabs/website-speed-benchmarks-2027) |
+| **2027 Local Business AI Search Readiness Census** | 1,063 sites (949 clean HTML, 114 WAF walls, 135 Chromium audits) | 30.6% AI-ready (75+); 64.6% miss typed `LocalBusiness` JSON-LD; 27.5% publish verified `/llms.txt`; 10.7% hit WAF bot walls | [Full Census](https://mirin.com/research/local-business-ai-search-readability-2027) · [Open Dataset](https://github.com/mirinlabs/ai-search-readability-benchmark-2027) · [DOI](https://doi.org/10.5281/zenodo.24695958) |
+| **2027 Small Business Website Speed Benchmark** | 692 sites (686 valid Lighthouse mobile LCP) | 8.13s median lab mobile LCP; 92.9% load over 3.0s; only 3.5% meet Google's 2.5s Good threshold; 58.3% fail readability | [Full Benchmark](https://mirin.com/research/small-business-website-speed-benchmark-2027) · [Open Dataset](https://github.com/mirinlabs/website-speed-benchmarks-2027) · [DOI](https://doi.org/10.5281/zenodo.24695956) |
+| **2027 State of Private Practice Websites** | 170 therapist sites (169 valid Lighthouse mobile LCP) | 10.35s median lab mobile LCP; 97.0% load over 3.0s; 1.8% meet Google's 2.5s Good threshold; 56.2% fail readability | [Full Study](https://mirin.com/research/state-of-therapist-websites-2027) · [Open Dataset](https://github.com/mirinlabs/website-speed-benchmarks-2027) · [DOI](https://doi.org/10.5281/zenodo.24695956) |
 
 ## Free Browser-Local Diagnostic Tools
 
@@ -24,4 +24,5 @@ This organization hosts public open-data web performance and AI search readiness
 
 - [Mirin Homepage](https://mirin.com) · [Pricing](https://mirin.com/pricing) · [Documentation](https://mirin.com/docs)
 - [Domain Ownership & Content Export Policy](https://mirin.com/docs/domain-and-export)
+- Archival Research Mirrors: [Zenodo CERN Community](https://zenodo.org/communities/mirin-research) · [Hashnode Research Blog](https://mirinlabs.hashnode.dev) · [Dev.to](https://dev.to/mirinlabs)
 - Industry Guides: [Therapists](https://mirin.com/therapists) · [Med Spas](https://mirin.com/med-spas) · [Home Trades](https://mirin.com/trades) · [Done-for-You Small Business Websites](https://mirin.com/done-for-you-small-business-website)
